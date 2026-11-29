@@ -1,0 +1,15 @@
+{
+  "name": "THEOLOGOS",
+  "short_name": "THEOLOGOS",
+  "description": "Study, library and pulpit: your THEOLOGOS library on the iPad, offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f5f0",
+  "theme_color": "#1f4e79",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
